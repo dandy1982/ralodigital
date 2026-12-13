@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-electric-blue: #1A6BFF;
+  --color-on-electric-blue: #FFFFFF;
+  --color-neon-violet: #8D01EF;
+  --color-on-neon-violet: #FFFFFF;
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #0B2E1B;
+  --color-on-success-container: #86EFAC;
+
+  --color-dark-primary: #B3C5FF;
+  --color-dark-on-primary: #002B75;
+  --color-dark-primary-container: #1A6BFF;
+  --color-dark-on-primary-container: #FFFEFF;
+  --color-dark-secondary: #DDB8FF;
+  --color-dark-on-secondary: #490080;
+  --color-dark-secondary-container: #8D01EF;
+  --color-dark-on-secondary-container: #ECD3FF;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #0B0E18;
+  --color-dark-on-background: #E1E1F1;
+  --color-dark-surface: #11131D;
+  --color-dark-surface-dim: #0B0E18;
+  --color-dark-surface-bright: #373944;
+  --color-dark-surface-container-lowest: #0B0E18;
+  --color-dark-surface-container-low: #191B26;
+  --color-dark-surface-container: #1D1F2A;
+  --color-dark-surface-container-high: #272935;
+  --color-dark-surface-container-highest: #323440;
+  --color-dark-on-surface: #F4F6FF;
+  --color-dark-on-surface-variant: #C2C6D8;
+  --color-dark-outline: #8C90A1;
+  --color-dark-outline-variant: #2C303E;
+
+  --font-display: "Wix Madefor Display", sans-serif;
+  --font-headline: "Wix Madefor Display", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

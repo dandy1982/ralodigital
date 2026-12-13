@@ -1,0 +1,843 @@
+<!DOCTYPE html><html lang="es" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RALO Digital — Catálogo de Productos</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5bfd825050dc9d9a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#1A6BFF',
+        'on-electric-blue': '#FFFFFF',
+        'neon-violet': '#8D01EF',
+        'on-neon-violet': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#0B2E1B',
+        'on-success-container': '#86EFAC',
+        'light-primary': '#0053D3',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1A6BFF',
+        'light-on-primary-container': '#FFFEFF',
+        'light-secondary': '#7F00D9',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#9D2AFF',
+        'light-on-secondary-container': '#FCF1FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FF',
+        'light-on-background': '#191B26',
+        'light-surface': '#FBF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FF',
+        'light-surface-container': '#ECEDFC',
+        'light-surface-container-high': '#E7E7F6',
+        'light-surface-container-highest': '#E1E1F1',
+        'light-on-surface': '#191B26',
+        'light-on-surface-variant': '#424655',
+        'light-outline': '#727687',
+        'light-outline-variant': '#C2C6D8',
+        'dark-primary': '#B3C5FF',
+        'dark-on-primary': '#002B75',
+        'dark-primary-container': '#1A6BFF',
+        'dark-on-primary-container': '#FFFEFF',
+        'dark-secondary': '#DDB8FF',
+        'dark-on-secondary': '#490080',
+        'dark-secondary-container': '#8D01EF',
+        'dark-on-secondary-container': '#ECD3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B0E18',
+        'dark-on-background': '#E1E1F1',
+        'dark-surface': '#11131D',
+        'dark-surface-dim': '#0B0E18',
+        'dark-surface-bright': '#373944',
+        'dark-surface-container-lowest': '#0B0E18',
+        'dark-surface-container-low': '#191B26',
+        'dark-surface-container': '#1D1F2A',
+        'dark-surface-container-high': '#272935',
+        'dark-surface-container-highest': '#323440',
+        'dark-on-surface': '#F4F6FF',
+        'dark-on-surface-variant': '#C2C6D8',
+        'dark-outline': '#8C90A1',
+        'dark-outline-variant': '#2C303E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@700;800&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-surface font-body antialiased selection:bg-electric-blue selection:text-on-electric-blue">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Announcement Strip -->
+    <div class="bg-dark-surface-container-low border-b border-dark-outline-variant py-2 px-gutter-md lg:px-page-margin">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm text-body-sm text-dark-on-surface-variant">
+        <span class="inline-flex items-center gap-gutter-xs" data-design-text-token="body-sm">
+          <span class="material-symbols-outlined text-body-md text-electric-blue" aria-hidden="true">local_shipping</span>
+          Despachos a todo el país
+        </span>
+        <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-dark-secondary" data-design-text-token="label-sm">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified_user</span>
+          Garantía oficial en equipos y reparaciones
+        </span>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-dark-background border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-3 flex items-center justify-between gap-gutter-md">
+
+        <!-- Brand Logo (Left) -->
+        <a href="../ralo-storefront/RaloStorefront.html" class="shrink-0 flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-electric-blue rounded" aria-label="RALO Digital Inicio">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHd7M9HkahAecYyrhZaELn0D8qMBxwXozVHrhqkz0Y9D-INzgrO3pNTbL4PgQdaFEqM2xKcxTP86xQMptaJZGEmkGJsHjoYjIrdbSthWkr0ze9sFAFzqZWPKWSRFwL3N_OzV58Ezc43HOLrIiFV6ZBlM3ClCTVB6DUuoejfeCjcNr8fcblcabR1c8dqYVbneE8wQMoLoOOUGAK49hUpLJTywtgknj8iJT9u-vD5a3XeQ3vgAA6w0khp1c" alt="RALO Digital — Tecnología y Servicio Técnico" class="h-10 w-auto object-contain rounded-sm" data-stitch-original-src="f3637a597cbc1426===../../uploads/captura-de-pantalla-2026-11-28-111652-be1675.png">
+        </a>
+
+        <!-- Category Dropdowns (Desktop) -->
+        <nav class="hidden lg:flex items-center gap-gutter-sm" aria-label="Categorías principales">
+          <!-- Dropdown: Celulares -->
+          <div class="relative group">
+            <button type="button" onclick="selectCategory(&#39;Celulares&#39;)" class="inline-flex items-center gap-gutter-xs px-3 py-2 rounded text-label-lg font-label text-dark-on-surface hover:text-electric-blue hover:bg-dark-surface-container-low transition-colors duration-state-change ease-state-change" aria-haspopup="true">
+              <span data-design-text-token="label-lg">Celulares</span>
+              <span class="material-symbols-outlined text-body-md text-dark-outline" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="hidden group-hover:flex group-focus-within:flex flex-col absolute left-0 top-full pt-2 w-56 z-50">
+              <div class="rounded-md bg-dark-surface-container-high border border-dark-outline-variant p-2 flex flex-col gap-1">
+                <button type="button" onclick="selectCategory(&#39;Celulares&#39;)" class="text-left px-3 py-2 rounded text-body-sm text-dark-on-surface hover:bg-dark-surface-container-highest hover:text-electric-blue">iPhone Sellados</button>
+                <button type="button" onclick="selectCategory(&#39;Celulares&#39;)" class="text-left px-3 py-2 rounded text-body-sm text-dark-on-surface hover:bg-dark-surface-container-highest hover:text-electric-blue">Samsung Galaxy</button>
+                <button type="button" onclick="selectCategory(&#39;Celulares&#39;)" class="text-left px-3 py-2 rounded text-body-sm text-dark-on-surface hover:bg-dark-surface-container-highest hover:text-electric-blue">Equipos Xiaomi &amp; Motorola</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dropdown: Accesorios -->
+          <div class="relative group">
+            <button type="button" onclick="selectCategory(&#39;Fundas y Cargadores&#39;)" class="inline-flex items-center gap-gutter-xs px-3 py-2 rounded text-label-lg font-label text-dark-on-surface hover:text-electric-blue hover:bg-dark-surface-container-low transition-colors duration-state-change ease-state-change" aria-haspopup="true">
+              <span data-design-text-token="label-lg">Accesorios</span>
+              <span class="material-symbols-outlined text-body-md text-dark-outline" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="hidden group-hover:flex group-focus-within:flex flex-col absolute left-0 top-full pt-2 w-56 z-50">
+              <div class="rounded-md bg-dark-surface-container-high border border-dark-outline-variant p-2 flex flex-col gap-1">
+                <button type="button" onclick="selectCategory(&#39;Fundas y Cargadores&#39;)" class="text-left px-3 py-2 rounded text-body-sm text-dark-on-surface hover:bg-dark-surface-container-highest hover:text-electric-blue">Fundas MagSafe &amp; Vidrios</button>
+                <button type="button" onclick="selectCategory(&#39;Fundas y Cargadores&#39;)" class="text-left px-3 py-2 rounded text-body-sm text-dark-on-surface hover:bg-dark-surface-container-highest hover:text-electric-blue">Cargadores Rápidos GaN</button>
+                <button type="button" onclick="selectCategory(&#39;Auriculares&#39;)" class="text-left px-3 py-2 rounded text-body-sm text-dark-on-surface hover:bg-dark-surface-container-highest hover:text-electric-blue">Auriculares &amp; Audio</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dropdown: Notebooks -->
+          <div class="relative group">
+            <button type="button" onclick="selectCategory(&#39;Notebooks y Hubs&#39;)" class="inline-flex items-center gap-gutter-xs px-3 py-2 rounded text-label-lg font-label text-dark-on-surface hover:text-electric-blue hover:bg-dark-surface-container-low transition-colors duration-state-change ease-state-change" aria-haspopup="true">
+              <span data-design-text-token="label-lg">Notebooks</span>
+              <span class="material-symbols-outlined text-body-md text-dark-outline" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="hidden group-hover:flex group-focus-within:flex flex-col absolute left-0 top-full pt-2 w-56 z-50">
+              <div class="rounded-md bg-dark-surface-container-high border border-dark-outline-variant p-2 flex flex-col gap-1">
+                <button type="button" onclick="selectCategory(&#39;Notebooks y Hubs&#39;)" class="text-left px-3 py-2 rounded text-body-sm text-dark-on-surface hover:bg-dark-surface-container-highest hover:text-electric-blue">Hubs USB-C &amp; Adaptadores</button>
+                <button type="button" onclick="selectCategory(&#39;Fundas y Cargadores&#39;)" class="text-left px-3 py-2 rounded text-body-sm text-dark-on-surface hover:bg-dark-surface-container-highest hover:text-electric-blue">Cargadores USB-C 65W+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dropdown: Servicio Técnico -->
+          <div class="relative group">
+            <a href="../ralo-storefront/RaloStorefront.html#servicio-tecnico" class="inline-flex items-center gap-gutter-xs px-3 py-2 rounded text-label-lg font-label text-dark-secondary hover:bg-dark-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Servicio Técnico</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+            </a>
+            <div class="hidden group-hover:flex group-focus-within:flex flex-col absolute left-0 top-full pt-2 w-60 z-50">
+              <div class="rounded-md bg-dark-surface-container-high border border-dark-outline-variant p-2 flex flex-col gap-1">
+                <a href="../ralo-storefront/RaloStorefront.html#servicio-tecnico" class="px-3 py-2 rounded text-body-sm text-dark-on-surface hover:bg-dark-surface-container-highest hover:text-dark-secondary">Cambio de Pantallas</a>
+                <a href="../ralo-storefront/RaloStorefront.html#servicio-tecnico" class="px-3 py-2 rounded text-body-sm text-dark-on-surface hover:bg-dark-surface-container-highest hover:text-dark-secondary">Cambio de Baterías</a>
+                <a href="../ralo-storefront/RaloStorefront.html#servicio-tecnico" class="px-3 py-2 rounded text-body-sm text-dark-on-surface hover:bg-dark-surface-container-highest hover:text-dark-secondary">Diagnóstico Profesional</a>
+              </div>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Searchbar (Center) -->
+        <div class="hidden md:block flex-1 max-w-md">
+          <!-- COMPONENT: searchbar-standard -->
+          <form id="header-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex items-center w-full">
+            <input id="search-input-01" type="search" aria-label="Buscar productos" placeholder="Buscar celulares, fundas, cargadores..." class="w-full pl-4 pr-11 py-2 rounded bg-dark-surface-container border border-dark-outline-variant text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-electric-blue focus:ring-1 focus:ring-electric-blue focus:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue">
+            <button type="submit" aria-label="Buscar" class="absolute right-2 inline-flex items-center justify-center w-8 h-8 rounded text-dark-on-surface-variant hover:text-electric-blue transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md">search</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right Actions: Cart Button with Counter + Mobile Menu -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button id="open-cart-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" aria-label="Abrir carrito de compras" onclick="openCartDrawer()" class="relative inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-electric-blue hover:bg-dark-surface-container-high">
+            <span class="material-symbols-outlined text-title-md text-electric-blue" aria-hidden="true">shopping_cart</span>
+            <span class="hidden sm:inline" data-design-text-token="label-lg">Carrito</span>
+            <span id="cart-count-badge" class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-electric-blue text-on-electric-blue font-label text-label-sm tabular-nums" data-design-text-token="label-sm">2</span>
+          </button>
+
+          <button type="button" onclick="toggleMobileMenu()" aria-label="Abrir menú" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface hover:border-electric-blue">
+            <span class="material-symbols-outlined text-title-md">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Search & Nav Drawer -->
+      <div id="mobile-nav" class="hidden lg:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-md py-gutter-md flex flex-col gap-gutter-md">
+        <form onsubmit="event.preventDefault(); applySearch(document.getElementById(&#39;mobile-search-input&#39;).value);" role="search" class="relative flex items-center w-full">
+          <input id="mobile-search-input" type="search" aria-label="Buscar productos en móvil" placeholder="Buscar productos..." class="w-full pl-4 pr-11 py-2 rounded bg-dark-surface-container border border-dark-outline-variant text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-electric-blue focus:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue">
+          <button type="submit" aria-label="Buscar" class="absolute right-2 inline-flex items-center justify-center w-8 h-8 text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md">search</span>
+          </button>
+        </form>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" onclick="selectCategory(&#39;Celulares&#39;); toggleMobileMenu();" class="text-left px-3 py-2 rounded bg-dark-surface-container text-label-lg text-dark-on-surface">Celulares</button>
+          <button type="button" onclick="selectCategory(&#39;Fundas y Cargadores&#39;); toggleMobileMenu();" class="text-left px-3 py-2 rounded bg-dark-surface-container text-label-lg text-dark-on-surface">Accesorios</button>
+          <button type="button" onclick="selectCategory(&#39;Auriculares&#39;); toggleMobileMenu();" class="text-left px-3 py-2 rounded bg-dark-surface-container text-label-lg text-dark-on-surface">Auriculares</button>
+          <a href="../ralo-storefront/RaloStorefront.html#servicio-tecnico" class="px-3 py-2 rounded bg-dark-surface-container text-label-lg text-dark-secondary">Servicio Técnico</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Catalog Page Header -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin pt-gutter-xl pb-gutter-lg border-b border-dark-outline-variant">
+        <div class="flex flex-col gap-gutter-md">
+          <nav aria-label="Ruta de navegación" class="flex items-center gap-gutter-xs text-body-sm text-dark-on-surface-variant">
+            <a href="../ralo-storefront/RaloStorefront.html" class="hover:text-electric-blue transition-colors" data-design-text-token="body-sm">Inicio</a>
+            <span class="material-symbols-outlined text-body-sm text-dark-outline" aria-hidden="true">chevron_right</span>
+            <span class="text-dark-on-surface font-label" data-design-text-token="body-sm">Catálogo de Productos</span>
+          </nav>
+
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 class="font-headline text-display-lg-mobile lg:text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">
+                Catálogo de Productos
+              </h1>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Equipos sellados, accesorios originales y soluciones de conectividad con entrega inmediata.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <span id="results-count" class="font-label text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">
+                9 productos disponibles
+              </span>
+              <div class="flex items-center gap-gutter-xs">
+                <label for="sort-select" class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Ordenar:</label>
+                <select id="sort-select" onchange="renderCatalog()" class="rounded bg-dark-surface-container border border-dark-outline-variant text-body-sm text-dark-on-surface py-2 pl-3 pr-8 focus:border-electric-blue focus:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue">
+                  <option value="featured">Más destacados</option>
+                  <option value="price-asc">Menor precio</option>
+                  <option value="price-desc">Mayor precio</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Catalog Body: Sidebar Filters + Product Grid -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Filter Sidebar -->
+          <aside class="lg:col-span-3 rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-lg" aria-label="Filtros del catálogo">
+            <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+              <h2 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Filtros</h2>
+              <button type="button" onclick="resetAllFilters()" class="font-label text-label-sm text-dark-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-electric-blue rounded">
+                Limpiar todo
+              </button>
+            </div>
+
+            <!-- Category Filter -->
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Categoría</h3>
+              <div class="flex flex-col gap-1" id="sidebar-categories">
+                <button type="button" onclick="selectCategory(&#39;Todos&#39;)" data-cat="Todos" class="cat-btn flex items-center justify-between px-3 py-2 rounded bg-electric-blue text-on-electric-blue text-body-sm font-label transition-colors">
+                  <span>Todas las categorías</span>
+                  <span class="tabular-nums">9</span>
+                </button>
+                <button type="button" onclick="selectCategory(&#39;Celulares&#39;)" data-cat="Celulares" class="cat-btn flex items-center justify-between px-3 py-2 rounded text-dark-on-surface-variant hover:bg-dark-surface-container text-body-sm font-label transition-colors">
+                  <span>Celulares</span>
+                  <span class="tabular-nums">3</span>
+                </button>
+                <button type="button" onclick="selectCategory(&#39;Fundas y Cargadores&#39;)" data-cat="Fundas y Cargadores" class="cat-btn flex items-center justify-between px-3 py-2 rounded text-dark-on-surface-variant hover:bg-dark-surface-container text-body-sm font-label transition-colors">
+                  <span>Fundas y Cargadores</span>
+                  <span class="tabular-nums">4</span>
+                </button>
+                <button type="button" onclick="selectCategory(&#39;Auriculares&#39;)" data-cat="Auriculares" class="cat-btn flex items-center justify-between px-3 py-2 rounded text-dark-on-surface-variant hover:bg-dark-surface-container text-body-sm font-label transition-colors">
+                  <span>Auriculares</span>
+                  <span class="tabular-nums">1</span>
+                </button>
+                <button type="button" onclick="selectCategory(&#39;Notebooks y Hubs&#39;)" data-cat="Notebooks y Hubs" class="cat-btn flex items-center justify-between px-3 py-2 rounded text-dark-on-surface-variant hover:bg-dark-surface-container text-body-sm font-label transition-colors">
+                  <span>Notebooks y Hubs</span>
+                  <span class="tabular-nums">1</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Stock Filter -->
+            <div class="flex flex-col gap-gutter-sm border-t border-dark-outline-variant pt-gutter-md">
+              <h3 class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Disponibilidad</h3>
+              <label class="inline-flex items-center gap-gutter-sm cursor-pointer text-body-sm text-dark-on-surface-variant">
+                <input id="only-in-stock" type="checkbox" onchange="renderCatalog()" class="rounded border-dark-outline-variant bg-dark-surface-container text-electric-blue focus:ring-electric-blue">
+                <span>Solo stock inmediato</span>
+              </label>
+            </div>
+
+            <!-- Price Range Filter -->
+            <div class="flex flex-col gap-gutter-sm border-t border-dark-outline-variant pt-gutter-md">
+              <h3 class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Rango de precio</h3>
+              <div class="flex flex-col gap-gutter-xs text-body-sm text-dark-on-surface-variant">
+                <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                  <input type="radio" name="priceRange" value="all" checked onchange="renderCatalog()" class="border-dark-outline-variant bg-dark-surface-container text-electric-blue focus:ring-electric-blue">
+                  <span>Todos los precios</span>
+                </label>
+                <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                  <input type="radio" name="priceRange" value="under-60" onchange="renderCatalog()" class="border-dark-outline-variant bg-dark-surface-container text-electric-blue focus:ring-electric-blue">
+                  <span>Hasta $60.000</span>
+                </label>
+                <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                  <input type="radio" name="priceRange" value="60-to-200" onchange="renderCatalog()" class="border-dark-outline-variant bg-dark-surface-container text-electric-blue focus:ring-electric-blue">
+                  <span>$60.000 a $200.000</span>
+                </label>
+                <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                  <input type="radio" name="priceRange" value="over-200" onchange="renderCatalog()" class="border-dark-outline-variant bg-dark-surface-container text-electric-blue focus:ring-electric-blue">
+                  <span>Más de $200.000</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Tech Service Quick Callout -->
+            <div class="rounded bg-dark-surface-container border border-neon-violet p-gutter-md flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-dark-secondary" data-design-text-token="label-sm">SERVICIO TÉCNICO</span>
+              <p class="font-body text-body-sm text-dark-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                ¿Necesitás cambiar pantalla o batería? Consultá presupuesto sin cargo.
+              </p>
+              <a href="https://wa.me/5493585729556?text=Hola%20RALO%20Digital%2C%20consulto%20por%20servicio%20t%C3%A9cnico" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-3 py-2 rounded bg-neon-violet text-on-neon-violet font-label text-label-sm hover:bg-dark-secondary-container transition-colors">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                <span>WhatsApp Técnico</span>
+              </a>
+            </div>
+          </aside>
+
+          <!-- Right Product Grid -->
+          <div class="lg:col-span-9 flex flex-col gap-gutter-lg">
+            <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-gutter-lg items-stretch">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-surface-container-low border-t border-dark-outline-variant pt-gutter-xl pb-gutter-lg">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-dark-outline-variant">
+
+          <!-- Brand & Social -->
+          <div class="flex flex-col gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHd7M9HkahAecYyrhZaELn0D8qMBxwXozVHrhqkz0Y9D-INzgrO3pNTbL4PgQdaFEqM2xKcxTP86xQMptaJZGEmkGJsHjoYjIrdbSthWkr0ze9sFAFzqZWPKWSRFwL3N_OzV58Ezc43HOLrIiFV6ZBlM3ClCTVB6DUuoejfeCjcNr8fcblcabR1c8dqYVbneE8wQMoLoOOUGAK49hUpLJTywtgknj8iJT9u-vD5a3XeQ3vgAA6w0khp1c" alt="RALO Digital" class="h-9 w-auto object-contain self-start rounded-sm" data-stitch-original-src="f3637a597cbc1426===../../uploads/captura-de-pantalla-2026-11-28-111652-be1675.png">
+            <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+              Venta de celulares, accesorios originales y laboratorio de servicio técnico especializado.
+            </p>
+            <div class="flex items-center gap-gutter-sm">
+              <a href="#top" aria-label="Instagram de RALO Digital" class="inline-flex items-center justify-center w-9 h-9 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface-variant hover:border-neon-violet hover:text-dark-secondary">
+                <span class="material-symbols-outlined text-title-md">photo_camera</span>
+              </a>
+              <a href="https://wa.me/5493585729556" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de RALO Digital" class="inline-flex items-center justify-center w-9 h-9 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface-variant hover:border-electric-blue hover:text-electric-blue">
+                <span class="material-symbols-outlined text-title-md">chat</span>
+              </a>
+              <a href="#top" aria-label="YouTube de RALO Digital" class="inline-flex items-center justify-center w-9 h-9 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface-variant hover:border-electric-blue hover:text-electric-blue">
+                <span class="material-symbols-outlined text-title-md">play_circle</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Enlaces rápidos -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Enlaces rápidos</h3>
+            <ul class="flex flex-col gap-gutter-xs text-body-sm text-dark-on-surface-variant">
+              <li><button type="button" onclick="selectCategory(&#39;Celulares&#39;)" class="hover:text-electric-blue transition-colors">Celulares</button></li>
+              <li><button type="button" onclick="selectCategory(&#39;Fundas y Cargadores&#39;)" class="hover:text-electric-blue transition-colors">Fundas y Cargadores</button></li>
+              <li><button type="button" onclick="selectCategory(&#39;Auriculares&#39;)" class="hover:text-electric-blue transition-colors">Auriculares</button></li>
+              <li><a href="../ralo-storefront/RaloStorefront.html#servicio-tecnico" class="hover:text-dark-secondary transition-colors">Servicio Técnico</a></li>
+            </ul>
+          </div>
+
+          <!-- Contacto -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Contacto</h3>
+            <ul class="flex flex-col gap-gutter-sm text-body-sm text-dark-on-surface-variant">
+              <li class="flex items-start gap-gutter-xs">
+                <span class="material-symbols-outlined text-body-md text-electric-blue shrink-0" aria-hidden="true">location_on</span>
+                <span>Blvd. Roca 2, Alejandro Roca, Córdoba</span>
+              </li>
+              <li class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-body-md text-electric-blue shrink-0" aria-hidden="true">schedule</span>
+                <span>Lun a Vie 9 a 19 hs · Sáb 8 a 12 hs</span>
+              </li>
+              <li class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-body-md text-electric-blue shrink-0" aria-hidden="true">mail</span>
+                <span>hola@ralodigital.com.ar</span>
+              </li>
+              <li class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-body-md text-electric-blue shrink-0" aria-hidden="true">chat</span>
+                <a href="https://wa.me/5493585729556" target="_blank" rel="noopener noreferrer" class="hover:text-electric-blue transition-colors tabular-nums">+5493585729556</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Medios de pago -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Medios de pago</h3>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-2.5 py-1 rounded bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">Mercado Pago</span>
+              <span class="px-2.5 py-1 rounded bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">Visa</span>
+              <span class="px-2.5 py-1 rounded bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">Mastercard</span>
+              <span class="px-2.5 py-1 rounded bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">Transferencia</span>
+              <span class="px-2.5 py-1 rounded bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">Modo</span>
+            </div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant pt-gutter-xs">
+              Hasta 6 cuotas sin interés y descuento por transferencia.
+            </p>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-wrap items-center justify-between gap-gutter-sm text-body-sm text-dark-outline">
+          <span>© 2026 RALO Digital. Todos los derechos reservados.</span>
+          <span>Checkout integrado con Tiendanube</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Slide-over Cart Drawer (Tiendanube Checkout Ready) -->
+  <div id="cart-backdrop" onclick="closeCartDrawer()" class="hidden fixed inset-0 z-50 bg-dark-background/80 transition-opacity duration-surface-enter" aria-hidden="true"></div>
+
+  <!-- COMPONENT: drawer-right -->
+  <aside id="cart-drawer" data-component-id="drawer-right" data-component-type="drawer" data-component-variant="right" role="dialog" aria-modal="true" aria-labelledby="drawer-right-01-title" class="hidden fixed top-0 right-0 z-50 min-h-screen w-full max-w-md bg-dark-surface-container-low border-l border-dark-outline-variant flex flex-col justify-between">
+    <header class="flex items-center justify-between p-gutter-md border-b border-dark-outline-variant">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-md text-electric-blue" aria-hidden="true">shopping_bag</span>
+        <h2 id="drawer-right-01-title" class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">
+          Tu carrito (<span id="drawer-item-count" class="tabular-nums">2</span>)
+        </h2>
+      </div>
+      <button type="button" onclick="closeCartDrawer()" aria-label="Cerrar carrito" class="inline-flex items-center justify-center w-9 h-9 rounded border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface hover:border-electric-blue">
+        <span class="material-symbols-outlined text-title-md">close</span>
+      </button>
+    </header>
+
+    <div id="cart-items-container" class="flex-1 overflow-y-auto p-gutter-md flex flex-col gap-gutter-md">
+      <!-- Cart items rendered dynamically -->
+    </div>
+
+    <footer class="p-gutter-md border-t border-dark-outline-variant bg-dark-surface-container flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Subtotal</span>
+        <span id="cart-subtotal" class="font-headline text-headline-md text-dark-on-surface tabular-nums" data-design-text-token="headline-md">$0</span>
+      </div>
+      <button type="button" onclick="proceedToTiendanubeCheckout()" class="w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-electric-blue text-on-electric-blue font-label text-label-lg hover:bg-dark-primary-container transition-colors duration-state-change ease-state-change">
+        <span data-design-text-token="label-lg">Finalizar compra</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+      </button>
+      <p id="checkout-status-msg" class="text-center font-body text-body-sm text-dark-outline">
+        Checkout seguro conectado a Tiendanube
+      </p>
+    </footer>
+  </aside>
+
+  <script data-stitch-original-script="11a30672e5a47272===../../images/prod_iphone_15_pro.jpg|||3c067db880f18063===../../images/prod_samsung_s24.jpg|||82ad6fd9fee2bf98===../../images/prod_xiaomi_14.jpg|||e053ff643693ff18===../../images/prod_magsafe_case.jpg|||19473ad4ec9ee346===../../images/prod_gan_charger.jpg|||e2158219f3a1d002===../../images/prod_earbuds_anc.jpg|||1393cc4f235d3054===../../images/prod_powerbank.jpg|||35eb1a2bb31c88ab===../../images/prod_macbook_hub.jpg|||dd5ec800cf95363a===../../images/prod_tempered_glass.jpg">
+    const PRODUCTS = [
+      {
+        id: 'iphone-15-pro',
+        name: 'iPhone 15 Pro 256GB',
+        subtitle: 'Titanio Natural · Sellado con garantía',
+        category: 'Celulares',
+        price: 1499900,
+        stock: 'En stock',
+        inStock: true,
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrA9cCtw97BuGcuarVSX7ynxkGoR5bGd5Lpgpn4Jbp0pnufHmgH2jLmM-PcTb_OGCYEiiuBxv3kAYnuEVyWDxcA1oxbSA3LYeu3Aa-lsDxuDEjZbM4jEWumVJjWkzbypb1Xx3PMAeTnYcvxKYgUCSRacw6TC6otpqKddwsUfmQt0KRMpP8UtLVWUt7u7PMMS4BpQaaWwwDQJIJ1L-cY5GIS64Zc6oF-ocNgzJ8UdTLp-RQ4Z_aht3_pSj3DJ1w'
+      },
+      {
+        id: 'samsung-s24-ultra',
+        name: 'Samsung Galaxy S24 Ultra',
+        subtitle: '512GB · S-Pen integrado · Liberado',
+        category: 'Celulares',
+        price: 1389000,
+        stock: 'En stock',
+        inStock: true,
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBgDqIGoqOK9PJ2URzLnZoA7WeuxIXEq4NdI8gktiw8whAtsSRlQIG95b1wALHPwoiALlIe2skh6qGG1SH6kNm6B4YM3j-MP_U_86WRWxcp9WuyDajdA2Zte3eK5Ah-gBkAo_wDZl4JT87vFsODb4lzQDWFyM_EUB7wBDEpHwhcP1DDFLbkdtWaZnEj0Dlr_lFeSOtbdhnwhX0Fd5EZF7yJXWKG7ViIjlLJug2_Vog7XG6aL_ZS0_fV3g'
+      },
+      {
+        id: 'xiaomi-14-pro',
+        name: 'Xiaomi 14 5G 256GB',
+        subtitle: 'Óptica Leica · Carga HyperCharge 90W',
+        category: 'Celulares',
+        price: 899000,
+        stock: 'En stock',
+        inStock: true,
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBo4Q7lHgKEC2Wx0jloPHlJSC8YwcK60q6u3dXaL6OAgeGqXscisIGYvN850z53NWJD9di6_iCQr2Gyl3j2YRTSsSKvUkE_giBZ_KiWsWQCqizLjXwC29IoX4LG7oaBHHl6RtrPaxbm-IV0P5b5cEkrzqD5Z3OXMitkZ9WOLrrMg0qLFG3b4gr1U-4aoc_RSAh4DISlo90ePE2xSOHox6cXrUrY-4IFl1Wq-GAPShs4N_MNtpduB-cN'
+      },
+      {
+        id: 'funda-magsafe-kevlar',
+        name: 'Funda MagSafe Kevlar Armor',
+        subtitle: 'Protección anti-impacto + anillo magnético',
+        category: 'Fundas y Cargadores',
+        price: 34900,
+        stock: 'En stock',
+        inStock: true,
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrASLn0CJUohINeR7fNklF7fvpbrwSVXnxarcZMO4J5cbYuug_WvpbZbfBVtOQ7ict1h9hvmsII4jFvltdWtpRjNr9Ezx_5HY8BY_L6C2-eus_Av3batr0Ul9QM_2JkIkC_LWZwGV_qs8hNkCoBbSMZIXyFjSIjQ6h3TIc690BVmNxWbMydQ__ma_nLKwUAHYqfFcY36vJVr-cgRg0yensfNcLsCIsNRlDOGkwmFY5TG2hqm4iaQtoJOuuTA'
+      },
+      {
+        id: 'cargador-gan-65w',
+        name: 'Cargador GaN 65W + Cable USB-C',
+        subtitle: 'Carga rápida dual · Cable mallado 2m',
+        category: 'Fundas y Cargadores',
+        price: 48500,
+        stock: 'En stock',
+        inStock: true,
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDX1gyFI8CFjEBYdZUCUGAo0NEgLEzSHcQVAIJSLxqnzkAQVzLFRyWAoDh9Sm7xwPILp-f1jlD9-3M5WeoYkWw5aVHQKBy31vA-kv8k03kVwZeZZ1Byxcqm4D-LDr8qei71J4UC2MietlnfTAPHlR52R0xVKjCCvTfoospuJkGfGcGNSANM9J-hsEeGH0HRDHzYx7cFWGhIeB6XKFoxnAk8RFMLx4qTwkHNWhbyYKCusd2n_zfDqEjfcQ'
+      },
+      {
+        id: 'auriculares-anc-pro',
+        name: 'Auriculares Pro ANC Wireless',
+        subtitle: 'Cancelación activa · 32h de autonomía',
+        category: 'Auriculares',
+        price: 79900,
+        stock: 'Últimas unidades',
+        inStock: false,
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrB2FlZjGCDdhmY0uhvH6-lhTw21NI-PGbIJfZJY8gqU5KfW5doj1ytSJ5RmaIvg0stZT_XnHCBOjkdVPuTRneRtju3rOuJ8dZeLONb7Z6hHyjEw7AJDVDiJh25ZI0PuweLzK1U4-4yN3p_AVWTEiaxDNUlBUbSnEr3ZFpb_g8_qzan8m7CmYpbXU0Ftyohvdfgds9Lqu1QhkMxFssauDfBSbqVIZ9kn8bIGgJ3XrH4NmlAgu4nLegfR7Q'
+      },
+      {
+        id: 'powerbank-magsafe-10k',
+        name: 'Power Bank MagSafe 10.000mAh',
+        subtitle: 'Carga inalámbrica 15W + USB-C PD',
+        category: 'Fundas y Cargadores',
+        price: 64500,
+        stock: 'En stock',
+        inStock: true,
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBjOY6iDuuC079zBjnT4_xfPeXN5Zm_XGgLNpND9Ye8hcBgCwo3f1P4gmrqE3dRsdsJENXlZijBRbsil9ePJWjgUClwbVbSlbtiSud8T-uXUeotB1YF8JyqaZ-es63iob0sTMS6QrGJTKyR_DCZnKTyY0qkir_9dsIwQtG2t2NDfY3oAh9H08rselM5uZFJgXDTOG2salailJRiZrrtNtwQeuY9ZQ-fshY2Q2s3v_-aTBpR34AjOMU2'
+      },
+      {
+        id: 'hub-usbc-7en1',
+        name: 'Hub USB-C Aluminio 7 en 1',
+        subtitle: 'HDMI 4K + 3x USB 3.0 + PD 100W',
+        category: 'Notebooks y Hubs',
+        price: 54900,
+        stock: 'En stock',
+        inStock: true,
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCwpcJvwi8q_JzCdht3m0i4seO98to0Lkrdu8oX3dUgwvtZagRuck6-iN32gfznAo9VXaRhNxEdTDtFxNGGcyMZ5ikdbg4ZnkfWzo9N2MiwJHgZFN3huiOgxm178nj39vzbAT69AP50s9S0qZ2NujvvA27y9QITn1mP8kCKqoXdcv6Ui-SCoiAKMfgnbX4VkyWGINYvYKn-u1SQGqhm4tNlj0Kqql1wyM-9hKCXok3Uj4vT0X2jtyxM6YU'
+      },
+      {
+        id: 'templado-privacy-9h',
+        name: 'Vidrio Templado 9H Privacy',
+        subtitle: 'Anti-espía + kit de colocación rápida',
+        category: 'Fundas y Cargadores',
+        price: 16900,
+        stock: 'En stock',
+        inStock: true,
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAwTB9aRn9t2aPMJadttpYWnYL_hXtPZGL107LUFqfvxCEwVcpd1hBqqwunUSwKAUkIEBMOTP7sAEn_4bOxmK2Ct2N6GB2drXBQ-jgmoAttgGS7Hx2hvo8LO43uG7eTj3e326gakTDTIRQKwp_T9NUKxADdSmLEAn3PE8wQsgq-mx55Jy0eDPT6jJHqhqdfpwIDh2M6MWv78oQSdsMgZdG2BXxZLb6wST-4WkuwXX2TUIBQjGAiOuCa0yZmf5U'
+      }
+    ];
+
+    let activeCategory = 'Todos';
+    let searchQuery = '';
+    let cart = [
+      { id: 'cargador-gan-65w', qty: 1 },
+      { id: 'funda-magsafe-kevlar', qty: 1 }
+    ];
+
+    function formatARS(amount) {
+      return '$' + amount.toLocaleString('es-AR');
+    }
+
+    function selectCategory(category) {
+      activeCategory = category;
+      document.querySelectorAll('.cat-btn').forEach((btn) => {
+        const isCurrent = btn.getAttribute('data-cat') === category;
+        if (isCurrent) {
+          btn.className = 'cat-btn flex items-center justify-between px-3 py-2 rounded bg-electric-blue text-on-electric-blue text-body-sm font-label transition-colors';
+        } else {
+          btn.className = 'cat-btn flex items-center justify-between px-3 py-2 rounded text-dark-on-surface-variant hover:bg-dark-surface-container text-body-sm font-label transition-colors';
+        }
+      });
+      renderCatalog();
+    }
+
+    function resetAllFilters() {
+      searchQuery = '';
+      const desktopSearch = document.getElementById('search-input-01');
+      if (desktopSearch) desktopSearch.value = '';
+      const mobileSearch = document.getElementById('mobile-search-input');
+      if (mobileSearch) mobileSearch.value = '';
+      document.getElementById('only-in-stock').checked = false;
+      const allPriceRadio = document.querySelector('input[name="priceRange"][value="all"]');
+      if (allPriceRadio) allPriceRadio.checked = true;
+      document.getElementById('sort-select').value = 'featured';
+      selectCategory('Todos');
+    }
+
+    function applySearch(query) {
+      searchQuery = query;
+      renderCatalog();
+    }
+
+    function renderCatalog() {
+      const onlyInStock = document.getElementById('only-in-stock').checked;
+      const priceRangeEl = document.querySelector('input[name="priceRange"]:checked');
+      const priceRange = priceRangeEl ? priceRangeEl.value : 'all';
+      const sortMode = document.getElementById('sort-select').value;
+      const q = searchQuery.trim().toLowerCase();
+
+      let filtered = PRODUCTS.filter((p) => {
+        if (activeCategory !== 'Todos' && p.category !== activeCategory) return false;
+        if (onlyInStock && !p.inStock) return false;
+        if (priceRange === 'under-60' && p.price > 60000) return false;
+        if (priceRange === '60-to-200' && (p.price < 60000 || p.price > 200000)) return false;
+        if (priceRange === 'over-200' && p.price <= 200000) return false;
+        if (q && !p.name.toLowerCase().includes(q) && !p.subtitle.toLowerCase().includes(q) && !p.category.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      if (sortMode === 'price-asc') {
+        filtered = [...filtered].sort((a, b) => a.price - b.price);
+      } else if (sortMode === 'price-desc') {
+        filtered = [...filtered].sort((a, b) => b.price - a.price);
+      }
+
+      document.getElementById('results-count').textContent =
+        filtered.length === 1 ? '1 producto disponible' : `${filtered.length} productos disponibles`;
+
+      const grid = document.getElementById('catalog-grid');
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-xl text-center flex flex-col items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-lg text-dark-outline">search_off</span>
+            <p class="font-title text-title-md text-dark-on-surface">No encontramos productos con esos filtros</p>
+            <button type="button" onclick="resetAllFilters()" class="px-4 py-2 rounded bg-electric-blue text-on-electric-blue font-label text-label-lg">Limpiar filtros</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map((product) => `
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          class="h-full rounded-md bg-dark-surface-container-low border border-dark-outline-variant overflow-hidden flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:border-electric-blue"
+        >
+          <div class="relative bg-dark-surface-container aspect-[4/3] overflow-hidden">
+            <img
+              src="${product.image}"
+              alt="${product.name}"
+              class="w-full h-full object-cover"
+            >
+            <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">
+              ${product.stock}
+            </span>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-secondary" data-design-text-token="label-sm">${product.category}</span>
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">${product.name}</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant text-balance" data-design-text-token="body-sm">${product.subtitle}</p>
+            </header>
+            <footer class="pt-gutter-sm flex flex-col gap-gutter-sm">
+              <p class="font-headline text-headline-md text-dark-on-surface tabular-nums" data-design-text-token="headline-md">${formatARS(product.price)}</p>
+              <button
+                type="button"
+                onclick="addToCart('${product.id}')"
+                class="w-full inline-flex items-center justify-center gap-gutter-sm px-4 py-2.5 rounded bg-electric-blue text-on-electric-blue font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container"
+              >
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-design-text-token="label-lg">Agregar al carrito</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function addToCart(productId) {
+      const existing = cart.find((item) => item.id === productId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ id: productId, qty: 1 });
+      }
+      renderCart();
+      openCartDrawer();
+    }
+
+    function updateQty(productId, delta) {
+      const item = cart.find((entry) => entry.id === productId);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter((entry) => entry.id !== productId);
+      }
+      renderCart();
+    }
+
+    function renderCart() {
+      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('cart-count-badge').textContent = totalItems;
+      document.getElementById('drawer-item-count').textContent = totalItems;
+
+      const container = document.getElementById('cart-items-container');
+      let subtotal = 0;
+
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="flex-1 flex flex-col items-center justify-center text-center gap-gutter-md py-gutter-xl">
+            <span class="material-symbols-outlined text-headline-lg text-dark-outline">shopping_cart</span>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Tu carrito está vacío.</p>
+          </div>
+        `;
+      } else {
+        container.innerHTML = cart.map((entry) => {
+          const product = PRODUCTS.find((p) => p.id === entry.id);
+          if (!product) return '';
+          subtotal += product.price * entry.qty;
+          return `
+            <div class="flex items-center gap-gutter-md p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant">
+              <img src="${product.image}" alt="${product.name}" class="w-16 h-16 rounded-sm object-cover shrink-0">
+              <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+                <span class="font-title text-body-md text-dark-on-surface truncate" data-design-text-token="body-md">${product.name}</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">${formatARS(product.price)}</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <button type="button" onclick="updateQty('${product.id}', -1)" aria-label="Restar unidad" class="w-7 h-7 rounded border border-dark-outline-variant bg-dark-surface-container-low text-dark-on-surface hover:border-electric-blue">-</button>
+                <span class="w-6 text-center font-label text-label-sm tabular-nums">${entry.qty}</span>
+                <button type="button" onclick="updateQty('${product.id}', 1)" aria-label="Sumar unidad" class="w-7 h-7 rounded border border-dark-outline-variant bg-dark-surface-container-low text-dark-on-surface hover:border-electric-blue">+</button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      document.getElementById('cart-subtotal').textContent = formatARS(subtotal);
+    }
+
+    function openCartDrawer() {
+      document.getElementById('cart-backdrop').classList.remove('hidden');
+      document.getElementById('cart-drawer').classList.remove('hidden');
+    }
+
+    function closeCartDrawer() {
+      document.getElementById('cart-backdrop').classList.add('hidden');
+      document.getElementById('cart-drawer').classList.add('hidden');
+    }
+
+    function proceedToTiendanubeCheckout() {
+      const msg = document.getElementById('checkout-status-msg');
+      if (cart.length === 0) {
+        msg.textContent = 'Agregá al menos un producto para continuar.';
+        return;
+      }
+      msg.textContent = 'Redirigiendo al checkout de Tiendanube...';
+    }
+
+    function toggleMobileMenu() {
+      const nav = document.getElementById('mobile-nav');
+      nav.classList.toggle('hidden');
+    }
+
+    document.getElementById('header-search-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      applySearch(document.getElementById('search-input-01').value);
+    });
+
+    document.getElementById('search-input-01').addEventListener('input', function (e) {
+      applySearch(e.target.value);
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeCartDrawer();
+    });
+
+    renderCatalog();
+    renderCart();
+  </script>
+
+
+</body></html>

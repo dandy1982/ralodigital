@@ -1,0 +1,512 @@
+<!DOCTYPE html><html lang="es" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RALO Digital — Admin Carga de Productos</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5bfd825050dc9d9a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#1A6BFF',
+        'on-electric-blue': '#FFFFFF',
+        'neon-violet': '#8D01EF',
+        'on-neon-violet': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#0B2E1B',
+        'on-success-container': '#86EFAC',
+        'light-primary': '#0053D3',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1A6BFF',
+        'light-on-primary-container': '#FFFEFF',
+        'light-secondary': '#7F00D9',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#9D2AFF',
+        'light-on-secondary-container': '#FCF1FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FF',
+        'light-on-background': '#191B26',
+        'light-surface': '#FBF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FF',
+        'light-surface-container': '#ECEDFC',
+        'light-surface-container-high': '#E7E7F6',
+        'light-surface-container-highest': '#E1E1F1',
+        'light-on-surface': '#191B26',
+        'light-on-surface-variant': '#424655',
+        'light-outline': '#727687',
+        'light-outline-variant': '#C2C6D8',
+        'dark-primary': '#B3C5FF',
+        'dark-on-primary': '#002B75',
+        'dark-primary-container': '#1A6BFF',
+        'dark-on-primary-container': '#FFFEFF',
+        'dark-secondary': '#DDB8FF',
+        'dark-on-secondary': '#490080',
+        'dark-secondary-container': '#8D01EF',
+        'dark-on-secondary-container': '#ECD3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B0E18',
+        'dark-on-background': '#E1E1F1',
+        'dark-surface': '#11131D',
+        'dark-surface-dim': '#0B0E18',
+        'dark-surface-bright': '#373944',
+        'dark-surface-container-lowest': '#0B0E18',
+        'dark-surface-container-low': '#191B26',
+        'dark-surface-container': '#1D1F2A',
+        'dark-surface-container-high': '#272935',
+        'dark-surface-container-highest': '#323440',
+        'dark-on-surface': '#F4F6FF',
+        'dark-on-surface-variant': '#C2C6D8',
+        'dark-outline': '#8C90A1',
+        'dark-outline-variant': '#2C303E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@700;800&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-surface font-body antialiased selection:bg-electric-blue selection:text-on-electric-blue">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Left Admin Sidebar -->
+    <aside class="lg:w-64 shrink-0 bg-dark-surface-container-low border-b lg:border-b-0 lg:border-r border-dark-outline-variant flex flex-col justify-between lg:min-h-screen">
+      <div class="p-gutter-md flex flex-col gap-gutter-lg">
+        <!-- Brand & Admin Tag -->
+        <div class="flex items-center justify-between gap-gutter-sm pb-gutter-md border-b border-dark-outline-variant">
+          <a href="../ralo-storefront/RaloStorefront.html" class="flex items-center gap-gutter-sm" aria-label="RALO Digital">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHd7M9HkahAecYyrhZaELn0D8qMBxwXozVHrhqkz0Y9D-INzgrO3pNTbL4PgQdaFEqM2xKcxTP86xQMptaJZGEmkGJsHjoYjIrdbSthWkr0ze9sFAFzqZWPKWSRFwL3N_OzV58Ezc43HOLrIiFV6ZBlM3ClCTVB6DUuoejfeCjcNr8fcblcabR1c8dqYVbneE8wQMoLoOOUGAK49hUpLJTywtgknj8iJT9u-vD5a3XeQ3vgAA6w0khp1c" alt="RALO Digital" class="h-8 w-auto object-contain rounded-sm" data-stitch-original-src="f3637a597cbc1426===../../uploads/captura-de-pantalla-2026-11-28-111652-be1675.png">
+          </a>
+          <span class="px-2 py-0.5 rounded bg-dark-surface-container border border-neon-violet font-label text-label-sm text-dark-secondary">ADMIN</span>
+        </div>
+
+        <!-- Admin Navigation Menu -->
+        <nav class="flex lg:flex-col gap-gutter-xs overflow-x-auto" aria-label="Menú de administración">
+          <a href="#top" class="shrink-0 flex items-center gap-gutter-sm px-3 py-2.5 rounded text-body-md text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span>Resumen</span>
+          </a>
+
+          <a href="#carga-productos" class="shrink-0 flex items-center gap-gutter-sm px-3 py-2.5 rounded bg-electric-blue text-on-electric-blue font-label text-body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+            <span>Productos y Stock</span>
+          </a>
+
+          <a href="../ralo-checkout/RaloCheckout.html" class="shrink-0 flex items-center gap-gutter-sm px-3 py-2.5 rounded text-body-md text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+            <span>Pedidos Tiendanube</span>
+          </a>
+
+          <a href="../ralo-service/RaloService.html" class="shrink-0 flex items-center gap-gutter-sm px-3 py-2.5 rounded text-body-md text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">build</span>
+            <span>Servicio Técnico</span>
+          </a>
+
+          <a href="#top" class="shrink-0 flex items-center gap-gutter-sm px-3 py-2.5 rounded text-body-md text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+            <span>Configuración</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Bottom Sidebar: Store Link & Admin Profile -->
+      <div class="hidden lg:flex flex-col gap-gutter-md p-gutter-md border-t border-dark-outline-variant">
+        <a href="../ralo-storefront/RaloStorefront.html" class="flex items-center justify-between px-3 py-2.5 rounded border border-dark-outline-variant bg-dark-surface-container text-label-lg font-label text-dark-on-surface hover:border-electric-blue transition-colors">
+          <span>Ver tienda online</span>
+          <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">open_in_new</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm px-1">
+          <div class="w-9 h-9 rounded-full bg-dark-surface-container-high border border-neon-violet flex items-center justify-center font-label text-label-sm text-dark-secondary">
+            RL
+          </div>
+          <div class="flex flex-col">
+            <span class="font-label text-label-lg text-dark-on-surface">RALO Admin</span>
+            <span class="font-body text-body-sm text-dark-on-surface-variant">Alejandro Roca, Cba</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Admin Workspace -->
+    <div id="top" class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Admin Bar -->
+      <header class="sticky top-0 z-30 bg-dark-background border-b border-dark-outline-variant px-gutter-md lg:px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col">
+          <h1 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">
+            Carga y Gestión de Productos
+          </h1>
+          <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+            Publicá equipos, accesorios y repuestos sincronizados con Tiendanube.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <span class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">cloud_done</span>
+            Sincronizado Tiendanube
+          </span>
+          <button type="button" onclick="focusNewProductForm()" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-electric-blue text-on-electric-blue font-label text-label-lg hover:bg-dark-primary-container transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span>Nuevo producto</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="carga-productos" class="flex-1 p-gutter-md lg:p-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- KPI Summary Strip -->
+        <section class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md" aria-label="Resumen de inventario">
+          <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex items-center justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-sm text-dark-on-surface-variant">Productos publicados</span>
+              <span id="kpi-total-products" class="font-headline text-headline-lg text-dark-on-surface tabular-nums">6</span>
+            </div>
+            <div class="w-11 h-11 rounded-full bg-dark-surface-container border border-electric-blue flex items-center justify-center text-dark-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+            </div>
+          </div>
+
+          <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex items-center justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-sm text-dark-on-surface-variant">Unidades en stock</span>
+              <span id="kpi-total-stock" class="font-headline text-headline-lg text-dark-on-surface tabular-nums">54</span>
+            </div>
+            <div class="w-11 h-11 rounded-full bg-dark-surface-container border border-neon-violet flex items-center justify-center text-dark-secondary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">stacks</span>
+            </div>
+          </div>
+
+          <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex items-center justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-sm text-dark-on-surface-variant">Stock bajo (&lt; 5 u.)</span>
+              <span id="kpi-low-stock" class="font-headline text-headline-lg text-on-success-container tabular-nums">1</span>
+            </div>
+            <div class="w-11 h-11 rounded-full bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-dark-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">warning</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Main 2-Column Split: Upload Form + Product Table -->
+        <div class="grid grid-cols-1 xl:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left: Cargar Nuevo Producto Form -->
+          <section class="xl:col-span-5 rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-lg" aria-label="Formulario de carga de producto">
+            <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+              <h2 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Cargar nuevo producto</h2>
+              <span class="font-label text-label-sm text-dark-secondary">Catálogo + Tiendanube</span>
+            </div>
+
+            <form id="admin-product-form" onsubmit="event.preventDefault(); handleAddProduct();" class="flex flex-col gap-gutter-md">
+
+              <!-- Image Upload Box + Preview -->
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="prod-img-select" class="font-label text-label-sm text-dark-on-surface-variant">Foto del producto</label>
+                <div class="rounded-md border border-dashed border-electric-blue bg-dark-surface-container p-gutter-md flex items-center gap-gutter-md">
+                  <img id="preview-upload-img" src="https://lh3.googleusercontent.com/aida/ALJJyrA9cCtw97BuGcuarVSX7ynxkGoR5bGd5Lpgpn4Jbp0pnufHmgH2jLmM-PcTb_OGCYEiiuBxv3kAYnuEVyWDxcA1oxbSA3LYeu3Aa-lsDxuDEjZbM4jEWumVJjWkzbypb1Xx3PMAeTnYcvxKYgUCSRacw6TC6otpqKddwsUfmQt0KRMpP8UtLVWUt7u7PMMS4BpQaaWwwDQJIJ1L-cY5GIS64Zc6oF-ocNgzJ8UdTLp-RQ4Z_aht3_pSj3DJ1w" alt="Vista previa del producto" class="w-16 h-16 rounded-sm object-cover shrink-0 border border-dark-outline-variant" data-stitch-original-src="11a30672e5a47272===../../images/prod_iphone_15_pro.jpg">
+                  <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-dark-on-surface">Arrastrá tus fotos o elegí imagen</span>
+                    <select id="prod-img-select" onchange="document.getElementById(&#39;preview-upload-img&#39;).src = this.value;" class="w-full px-3 py-1.5 rounded bg-dark-surface-container-low border border-dark-outline-variant text-body-sm text-dark-on-surface focus:border-electric-blue focus:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue">
+                      <option value="../../images/prod_iphone_15_pro.jpg">iPhone 15 Pro (Foto estudio)</option>
+                      <option value="../../images/prod_samsung_s24.jpg">Samsung Galaxy S24 Ultra</option>
+                      <option value="../../images/prod_xiaomi_14.jpg">Xiaomi 14 5G</option>
+                      <option value="../../images/prod_magsafe_case.jpg">Funda MagSafe Kevlar</option>
+                      <option value="../../images/prod_gan_charger.jpg">Cargador GaN 65W</option>
+                      <option value="../../images/prod_earbuds_anc.jpg">Auriculares Pro ANC</option>
+                      <option value="../../images/prod_powerbank.jpg">Power Bank MagSafe</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product Name -->
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="prod-name" class="font-label text-label-sm text-dark-on-surface-variant">Nombre del producto</label>
+                <input id="prod-name" type="text" required placeholder="Ej. iPhone 16 Pro 256GB Titanio" class="w-full px-4 py-2.5 rounded bg-dark-surface-container border border-dark-outline-variant text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-electric-blue focus:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue">
+              </div>
+
+              <!-- Category & SKU -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="prod-category" class="font-label text-label-sm text-dark-on-surface-variant">Categoría</label>
+                  <select id="prod-category" class="w-full px-3 py-2.5 rounded bg-dark-surface-container border border-dark-outline-variant text-body-md text-dark-on-surface focus:border-electric-blue focus:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue">
+                    <option value="Celulares">Celulares</option>
+                    <option value="Fundas y Cargadores">Fundas y Cargadores</option>
+                    <option value="Auriculares">Auriculares</option>
+                    <option value="Notebooks y Hubs">Notebooks y Hubs</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="prod-sku" class="font-label text-label-sm text-dark-on-surface-variant">SKU / Código</label>
+                  <input id="prod-sku" type="text" required placeholder="RALO-IP16-256" class="w-full px-4 py-2.5 rounded bg-dark-surface-container border border-dark-outline-variant text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-electric-blue focus:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue">
+                </div>
+              </div>
+
+              <!-- Price ARS & Stock -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="prod-price" class="font-label text-label-sm text-dark-on-surface-variant">Precio (ARS)</label>
+                  <input id="prod-price" type="number" min="100" required placeholder="1599900" class="w-full px-4 py-2.5 rounded bg-dark-surface-container border border-dark-outline-variant text-body-md text-dark-on-surface placeholder:text-dark-outline tabular-nums focus:border-electric-blue focus:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue">
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="prod-stock" class="font-label text-label-sm text-dark-on-surface-variant">Stock inicial (u.)</label>
+                  <input id="prod-stock" type="number" min="0" required placeholder="10" class="w-full px-4 py-2.5 rounded bg-dark-surface-container border border-dark-outline-variant text-body-md text-dark-on-surface placeholder:text-dark-outline tabular-nums focus:border-electric-blue focus:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue">
+                </div>
+              </div>
+
+              <!-- Description -->
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="prod-desc" class="font-label text-label-sm text-dark-on-surface-variant">Descripción / Garantía</label>
+                <textarea id="prod-desc" rows="2" placeholder="Equipo sellado, liberado, garantía oficial 12 meses..." class="w-full px-4 py-2 rounded bg-dark-surface-container border border-dark-outline-variant text-body-sm text-dark-on-surface placeholder:text-dark-outline focus:border-electric-blue focus:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue"></textarea>
+              </div>
+
+              <!-- Publish Toggle -->
+              <label class="inline-flex items-center gap-gutter-sm cursor-pointer text-body-sm text-dark-on-surface-variant">
+                <input id="prod-publish" type="checkbox" checked class="rounded border-dark-outline-variant bg-dark-surface-container text-electric-blue focus:ring-electric-blue">
+                <span>Publicar inmediatamente en tienda y Tiendanube</span>
+              </label>
+
+              <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-electric-blue text-on-electric-blue font-label text-label-lg hover:bg-dark-primary-container transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">publish</span>
+                <span>Publicar producto</span>
+              </button>
+
+              <p id="admin-form-feedback" class="hidden font-body text-body-sm text-on-success-container text-center">
+                Producto cargado y sincronizado con el catálogo.
+              </p>
+            </form>
+          </section>
+
+          <!-- Right: Inventory Table -->
+          <section class="xl:col-span-7 rounded-lg bg-dark-surface-container-low border border-dark-outline-variant overflow-hidden flex flex-col" aria-label="Productos cargados">
+            <div class="p-gutter-lg border-b border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+              <h2 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Productos en catálogo</h2>
+              <div class="relative w-full sm:w-64">
+                <input id="admin-search" type="search" oninput="renderInventoryTable()" aria-label="Filtrar inventario" placeholder="Filtrar por nombre o SKU..." class="w-full pl-3 pr-9 py-2 rounded bg-dark-surface-container border border-dark-outline-variant text-body-sm text-dark-on-surface placeholder:text-dark-outline focus:border-electric-blue focus:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue">
+                <span class="material-symbols-outlined text-body-md text-dark-outline absolute right-3 top-2.5" aria-hidden="true">search</span>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-dark-outline-variant bg-dark-surface-container text-label-sm font-label text-dark-on-surface-variant">
+                    <th class="py-3 px-4">Producto</th>
+                    <th class="py-3 px-4">Categoría</th>
+                    <th class="py-3 px-4">Precio</th>
+                    <th class="py-3 px-4">Stock</th>
+                    <th class="py-3 px-4">Estado</th>
+                    <th class="py-3 px-4 text-right">Acciones</th>
+                  </tr>
+                </thead>
+                <tbody id="inventory-tbody" class="divide-y divide-dark-outline-variant text-body-sm">
+                  <!-- Populated dynamically -->
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+        </div>
+      </main>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="11a30672e5a47272===../../images/prod_iphone_15_pro.jpg|||3c067db880f18063===../../images/prod_samsung_s24.jpg|||e053ff643693ff18===../../images/prod_magsafe_case.jpg|||19473ad4ec9ee346===../../images/prod_gan_charger.jpg|||e2158219f3a1d002===../../images/prod_earbuds_anc.jpg|||1393cc4f235d3054===../../images/prod_powerbank.jpg|||11a30672e5a47272===../../images/prod_iphone_15_pro.jpg">
+    let inventory = [
+      { id: 1, name: 'iPhone 15 Pro 256GB', sku: 'RALO-IP15P', category: 'Celulares', price: 1499900, stock: 8, published: true, image: 'https://lh3.googleusercontent.com/aida/ALJJyrA9cCtw97BuGcuarVSX7ynxkGoR5bGd5Lpgpn4Jbp0pnufHmgH2jLmM-PcTb_OGCYEiiuBxv3kAYnuEVyWDxcA1oxbSA3LYeu3Aa-lsDxuDEjZbM4jEWumVJjWkzbypb1Xx3PMAeTnYcvxKYgUCSRacw6TC6otpqKddwsUfmQt0KRMpP8UtLVWUt7u7PMMS4BpQaaWwwDQJIJ1L-cY5GIS64Zc6oF-ocNgzJ8UdTLp-RQ4Z_aht3_pSj3DJ1w' },
+      { id: 2, name: 'Samsung Galaxy S24 Ultra', sku: 'RALO-S24U', category: 'Celulares', price: 1389000, stock: 5, published: true, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBgDqIGoqOK9PJ2URzLnZoA7WeuxIXEq4NdI8gktiw8whAtsSRlQIG95b1wALHPwoiALlIe2skh6qGG1SH6kNm6B4YM3j-MP_U_86WRWxcp9WuyDajdA2Zte3eK5Ah-gBkAo_wDZl4JT87vFsODb4lzQDWFyM_EUB7wBDEpHwhcP1DDFLbkdtWaZnEj0Dlr_lFeSOtbdhnwhX0Fd5EZF7yJXWKG7ViIjlLJug2_Vog7XG6aL_ZS0_fV3g' },
+      { id: 3, name: 'Funda MagSafe Kevlar Armor', sku: 'RALO-FMAG', category: 'Fundas y Cargadores', price: 34900, stock: 18, published: true, image: 'https://lh3.googleusercontent.com/aida/ALJJyrASLn0CJUohINeR7fNklF7fvpbrwSVXnxarcZMO4J5cbYuug_WvpbZbfBVtOQ7ict1h9hvmsII4jFvltdWtpRjNr9Ezx_5HY8BY_L6C2-eus_Av3batr0Ul9QM_2JkIkC_LWZwGV_qs8hNkCoBbSMZIXyFjSIjQ6h3TIc690BVmNxWbMydQ__ma_nLKwUAHYqfFcY36vJVr-cgRg0yensfNcLsCIsNRlDOGkwmFY5TG2hqm4iaQtoJOuuTA' },
+      { id: 4, name: 'Cargador GaN 65W + Cable USB-C', sku: 'RALO-GAN65', category: 'Fundas y Cargadores', price: 48500, stock: 12, published: true, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDX1gyFI8CFjEBYdZUCUGAo0NEgLEzSHcQVAIJSLxqnzkAQVzLFRyWAoDh9Sm7xwPILp-f1jlD9-3M5WeoYkWw5aVHQKBy31vA-kv8k03kVwZeZZ1Byxcqm4D-LDr8qei71J4UC2MietlnfTAPHlR52R0xVKjCCvTfoospuJkGfGcGNSANM9J-hsEeGH0HRDHzYx7cFWGhIeB6XKFoxnAk8RFMLx4qTwkHNWhbyYKCusd2n_zfDqEjfcQ' },
+      { id: 5, name: 'Auriculares Pro ANC Wireless', sku: 'RALO-ANC1', category: 'Auriculares', price: 79900, stock: 3, published: true, image: 'https://lh3.googleusercontent.com/aida/ALJJyrB2FlZjGCDdhmY0uhvH6-lhTw21NI-PGbIJfZJY8gqU5KfW5doj1ytSJ5RmaIvg0stZT_XnHCBOjkdVPuTRneRtju3rOuJ8dZeLONb7Z6hHyjEw7AJDVDiJh25ZI0PuweLzK1U4-4yN3p_AVWTEiaxDNUlBUbSnEr3ZFpb_g8_qzan8m7CmYpbXU0Ftyohvdfgds9Lqu1QhkMxFssauDfBSbqVIZ9kn8bIGgJ3XrH4NmlAgu4nLegfR7Q' },
+      { id: 6, name: 'Power Bank MagSafe 10.000mAh', sku: 'RALO-PB10K', category: 'Fundas y Cargadores', price: 64500, stock: 8, published: true, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBjOY6iDuuC079zBjnT4_xfPeXN5Zm_XGgLNpND9Ye8hcBgCwo3f1P4gmrqE3dRsdsJENXlZijBRbsil9ePJWjgUClwbVbSlbtiSud8T-uXUeotB1YF8JyqaZ-es63iob0sTMS6QrGJTKyR_DCZnKTyY0qkir_9dsIwQtG2t2NDfY3oAh9H08rselM5uZFJgXDTOG2salailJRiZrrtNtwQeuY9ZQ-fshY2Q2s3v_-aTBpR34AjOMU2' }
+    ];
+
+    function formatARS(amount) {
+      return '$' + Number(amount).toLocaleString('es-AR');
+    }
+
+    function updateKPIs() {
+      const activeCount = inventory.filter((p) => p.published).length;
+      const totalStock = inventory.reduce((sum, p) => sum + p.stock, 0);
+      const lowStock = inventory.filter((p) => p.stock < 5).length;
+
+      document.getElementById('kpi-total-products').textContent = activeCount;
+      document.getElementById('kpi-total-stock').textContent = totalStock;
+      document.getElementById('kpi-low-stock').textContent = lowStock;
+    }
+
+    function renderInventoryTable() {
+      const q = document.getElementById('admin-search').value.trim().toLowerCase();
+      const filtered = inventory.filter((item) =>
+        !q || item.name.toLowerCase().includes(q) || item.sku.toLowerCase().includes(q) || item.category.toLowerCase().includes(q)
+      );
+
+      const tbody = document.getElementById('inventory-tbody');
+      tbody.innerHTML = filtered.map((item) => {
+        const stockBadge = item.stock < 5
+          ? `<span class="px-2 py-0.5 rounded-full bg-dark-error-container text-dark-on-error-container font-label text-label-sm tabular-nums">${item.stock} u.</span>`
+          : `<span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm tabular-nums">${item.stock} u.</span>`;
+
+        const statusLabel = item.published
+          ? `<span class="text-dark-primary font-label text-label-sm">Publicado</span>`
+          : `<span class="text-dark-outline font-label text-label-sm">Borrador</span>`;
+
+        return `
+          <tr class="hover:bg-dark-surface-container transition-colors">
+            <td class="py-3 px-4">
+              <div class="flex items-center gap-gutter-sm">
+                <img src="${item.image}" alt="${item.name}" class="w-10 h-10 rounded-sm object-cover shrink-0 border border-dark-outline-variant">
+                <div class="flex flex-col min-w-0">
+                  <span class="font-title text-body-md text-dark-on-surface truncate max-w-48">${item.name}</span>
+                  <span class="font-label text-label-sm text-dark-outline tabular-nums">${item.sku}</span>
+                </div>
+              </div>
+            </td>
+            <td class="py-3 px-4 text-dark-on-surface-variant">${item.category}</td>
+            <td class="py-3 px-4 font-label text-dark-on-surface tabular-nums">${formatARS(item.price)}</td>
+            <td class="py-3 px-4">${stockBadge}</td>
+            <td class="py-3 px-4">${statusLabel}</td>
+            <td class="py-3 px-4 text-right">
+              <div class="inline-flex items-center gap-1">
+                <button type="button" onclick="adjustStock(${item.id}, 1)" aria-label="Sumar stock a ${item.name}" class="w-7 h-7 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface hover:border-electric-blue">+</button>
+                <button type="button" onclick="deleteProduct(${item.id})" aria-label="Eliminar ${item.name}" class="w-7 h-7 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface-variant hover:border-dark-error hover:text-dark-error inline-flex items-center justify-center">
+                  <span class="material-symbols-outlined text-body-md">delete</span>
+                </button>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      updateKPIs();
+    }
+
+    function handleAddProduct() {
+      const name = document.getElementById('prod-name').value.trim();
+      const category = document.getElementById('prod-category').value;
+      const sku = document.getElementById('prod-sku').value.trim().toUpperCase();
+      const price = parseInt(document.getElementById('prod-price').value, 10) || 0;
+      const stock = parseInt(document.getElementById('prod-stock').value, 10) || 0;
+      const published = document.getElementById('prod-publish').checked;
+      const image = document.getElementById('prod-img-select').value;
+
+      if (!name || !sku || price <= 0) return;
+
+      inventory.unshift({
+        id: Date.now(),
+        name,
+        sku,
+        category,
+        price,
+        stock,
+        published,
+        image
+      });
+
+      document.getElementById('admin-product-form').reset();
+      document.getElementById('preview-upload-img').src = 'https://lh3.googleusercontent.com/aida/ALJJyrA9cCtw97BuGcuarVSX7ynxkGoR5bGd5Lpgpn4Jbp0pnufHmgH2jLmM-PcTb_OGCYEiiuBxv3kAYnuEVyWDxcA1oxbSA3LYeu3Aa-lsDxuDEjZbM4jEWumVJjWkzbypb1Xx3PMAeTnYcvxKYgUCSRacw6TC6otpqKddwsUfmQt0KRMpP8UtLVWUt7u7PMMS4BpQaaWwwDQJIJ1L-cY5GIS64Zc6oF-ocNgzJ8UdTLp-RQ4Z_aht3_pSj3DJ1w';
+      const feedback = document.getElementById('admin-form-feedback');
+      feedback.classList.remove('hidden');
+      renderInventoryTable();
+    }
+
+    function adjustStock(id, delta) {
+      const item = inventory.find((p) => p.id === id);
+      if (!item) return;
+      item.stock = Math.max(0, item.stock + delta);
+      renderInventoryTable();
+    }
+
+    function deleteProduct(id) {
+      inventory = inventory.filter((p) => p.id !== id);
+      renderInventoryTable();
+    }
+
+    function focusNewProductForm() {
+      document.getElementById('prod-name').focus();
+    }
+
+    renderInventoryTable();
+  </script>
+
+
+</body></html>

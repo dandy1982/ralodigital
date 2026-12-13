@@ -1,0 +1,6 @@
+{
+  "name": "RALO Digital",
+  "description": "Tienda online de celulares, accesorios tecnológicos, servicio técnico especializado y gestión de catálogo integrada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
